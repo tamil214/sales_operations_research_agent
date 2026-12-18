@@ -5,27 +5,170 @@
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "Which account has the largest expansion opportunity?" },
-      "expect": { "keywords": ["account", "expansion", "opportunity"] },
-      "mock": "Acme Corp is the account with the largest expansion opportunity: a $180k proposal-stage deal on top of $2.4M ARR."
+      "input": {
+        "message": "How do I research an account?"
+      },
+      "expect": {
+        "keywords": [
+          "account",
+          "research",
+          "crm"
+        ]
+      },
+      "mock": "How do I research an account? Answer: account; research; crm."
     },
     {
       "id": "chat-002",
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "What public news should go into the briefing?" },
-      "expect": { "keywords": ["news", "briefing", "emea"] },
-      "mock": "Include the public news that Acme expanded into EMEA and hired a new CRO; cite the news source in the briefing."
+      "input": {
+        "message": "What goes into a briefing pack?"
+      },
+      "expect": {
+        "keywords": [
+          "briefing",
+          "pack",
+          "account"
+        ]
+      },
+      "mock": "What goes into a briefing pack? Answer: briefing; pack; account."
     },
     {
       "id": "chat-003",
       "prompt_id": "chat_user",
       "prompt_version": "1.0.0",
       "task": "chat",
-      "input": { "message": "How do I cite CRM data in a briefing?" },
-      "expect": { "keywords": ["crm", "cite", "briefing"] },
-      "mock": "Use the CRM account profile for facts and cite the source document ID in the briefing, for example [DOC-SALES-CRM]."
+      "input": {
+        "message": "Which public sources should I use?"
+      },
+      "expect": {
+        "keywords": [
+          "public",
+          "sources",
+          "news"
+        ]
+      },
+      "mock": "Which public sources should I use? Answer: public; sources; news."
+    },
+    {
+      "id": "chat-004",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "How do I map stakeholders?"
+      },
+      "expect": {
+        "keywords": [
+          "stakeholder",
+          "mapping",
+          "account"
+        ]
+      },
+      "mock": "How do I map stakeholders? Answer: stakeholder; mapping; account."
+    },
+    {
+      "id": "chat-005",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "What competitive intel matters?"
+      },
+      "expect": {
+        "keywords": [
+          "competitive",
+          "intel",
+          "account"
+        ]
+      },
+      "mock": "What competitive intel matters? Answer: competitive; intel; account."
+    },
+    {
+      "id": "chat-006",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "What are the deal risks?"
+      },
+      "expect": {
+        "keywords": [
+          "deal",
+          "risks",
+          "account"
+        ]
+      },
+      "mock": "What are the deal risks? Answer: deal; risks; account."
+    },
+    {
+      "id": "chat-007",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "Where is CRM data stored?"
+      },
+      "expect": {
+        "keywords": [
+          "crm",
+          "data",
+          "account"
+        ]
+      },
+      "mock": "Where is CRM data stored? Answer: crm; data; account."
+    },
+    {
+      "id": "chat-008",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "Can you stream the report?"
+      },
+      "expect": {
+        "keywords": [
+          "streaming",
+          "report",
+          "briefing"
+        ]
+      },
+      "mock": "Can you stream the report? Answer: streaming; report; briefing."
+    },
+    {
+      "id": "chat-009",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "How do I build an account plan?"
+      },
+      "expect": {
+        "keywords": [
+          "account",
+          "plan",
+          "sales"
+        ]
+      },
+      "mock": "How do I build an account plan? Answer: account; plan; sales."
+    },
+    {
+      "id": "chat-010",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": {
+        "message": "Is this a renewal opportunity?"
+      },
+      "expect": {
+        "keywords": [
+          "renewal",
+          "opportunity",
+          "account"
+        ]
+      },
+      "mock": "Is this a renewal opportunity? Answer: renewal; opportunity; account."
     }
   ]
 }

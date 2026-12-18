@@ -120,7 +120,7 @@ and the bundle budget check.
 
 | Brief requirement | Implementation |
 | --- | --- |
-| Research accounts across internal CRM data and public sources | Account corpus, CRM/news/product/competitive eval docs, multi-source RAG |
+| Research accounts across internal CRM data and public sources | Account corpus, CRM/news/product/competitive eval capstone, multi-source RAG |
 | Produce a defensible briefing pack | `/ask`, `/ask/stream`, citations, golden prompt regression, RAG eval report |
 | Tool use | `AgentTools` exposes scoped read/write tools; write tools are approval-gated |
 | Multi-source RAG | Hybrid search, reranking, query rewriting, access-controlled retrieval |
@@ -145,6 +145,17 @@ runs the full stack on port 8000.
 ```powershell
 docker compose up --build
 ```
+
+## Capstone evidence
+
+Day-21/Day-23 artifacts live in capstone/:
+
+- capstone/solution_design.md — brief decomposition, topology, UI wireframe, eval plan
+- capstone/evaluation_plan.md — golden set, RAG eval, metrics
+- capstone/evaluation_cost_report.md — measured metrics and cost controls
+- capstone/red_team_report.md — attacks, mitigations, residual risks
+- capstone/architecture_note.md — components, guardrails, deployment, rollback
+- .github/workflows/ci.yml — lint, typecheck, test, and web gates
 
 ## Notes
 

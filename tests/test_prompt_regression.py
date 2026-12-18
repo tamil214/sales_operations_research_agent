@@ -111,8 +111,8 @@ class TestGoldenSet:
     def test_golden_files_load(self) -> None:
         ticket_cases = load_golden(GOLDEN_DIR / "ticket_summary.json")
         chat_cases = load_golden(GOLDEN_DIR / "chat.json")
-        assert len(ticket_cases) == 3
-        assert len(chat_cases) == 3
+        assert len(ticket_cases) >= 10
+        assert len(chat_cases) >= 10
         for case in ticket_cases + chat_cases:
             assert case.prompt_version == "1.0.0"
             assert case.mock is not None
@@ -144,7 +144,7 @@ class TestGoldenSet:
         report = asyncio.run(run_golden(cases, run_case))
         assert report.mean_accuracy == pytest.approx(1.0)
         assert report.version_mismatches == []
-        assert len(report.cases) == 6
+        assert len(report.cases) == len(cases)
 
     def test_run_golden_flags_version_mismatch(self) -> None:
         case = GoldenCase(

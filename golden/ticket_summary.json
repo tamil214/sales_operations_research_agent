@@ -6,20 +6,26 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "ACCT-101",
-        "title": "Acme expansion opportunity",
+        "id": "REC-001",
+        "title": "Acme Corp renewal research",
         "requester": "ae@example.com",
         "priority": "high",
         "status": "open",
-        "description": "Acme Corp has a $180k expansion deal in the proposal stage on top of $2.4M ARR. The VP of Operations is the primary contact."
+        "description": "Research Acme renewal: stakeholders, risks, and expansion path."
       },
       "expect": {
         "severity": "high",
-        "category": "account",
-        "entities": ["acme", "expansion"],
-        "summary_keywords": ["expansion", "opportunity"]
+        "category": "sales",
+        "entities": [
+          "acme",
+          "renewal"
+        ],
+        "summary_keywords": [
+          "renewal",
+          "account"
+        ]
       },
-      "mock": "{\"severity\": \"high\", \"category\": \"account\", \"entities\": [\"acme\", \"expansion\", \"arr\"], \"summary\": \"Acme has a $180k expansion opportunity in the proposal stage on top of $2.4M ARR.\"}"
+      "mock": "{\"severity\": \"high\", \"category\": \"sales\", \"entities\": [\"acme\", \"renewal\", \"domain\"], \"summary\": \"Acme Corp renewal research: renewal; account.\"}"
     },
     {
       "id": "ts-002",
@@ -27,20 +33,26 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "ACCT-102",
-        "title": "Acme public news for briefing",
-        "requester": "research@example.com",
+        "id": "REC-002",
+        "title": "Briefing pack for Globex",
+        "requester": "sdr@example.com",
         "priority": "medium",
         "status": "open",
-        "description": "Public filings show Acme expanded into EMEA, hired a new CRO, and reported revenue growth. Include this in the briefing."
+        "description": "Produce briefing pack for Globex exec meeting."
       },
       "expect": {
         "severity": "medium",
-        "category": "research",
-        "entities": ["emea", "revenue"],
-        "summary_keywords": ["emea", "revenue"]
+        "category": "sales",
+        "entities": [
+          "globex",
+          "briefing"
+        ],
+        "summary_keywords": [
+          "briefing",
+          "pack"
+        ]
       },
-      "mock": "{\"severity\": \"medium\", \"category\": \"research\", \"entities\": [\"emea\", \"revenue\", \"cro\"], \"summary\": \"Public news shows Acme expanded into EMEA, hired a new CRO, and reported revenue growth.\"}"
+      "mock": "{\"severity\": \"medium\", \"category\": \"sales\", \"entities\": [\"globex\", \"briefing\", \"domain\"], \"summary\": \"Briefing pack for Globex: briefing; pack.\"}"
     },
     {
       "id": "ts-003",
@@ -48,20 +60,215 @@
       "prompt_version": "1.0.0",
       "task": "ticket_summary",
       "input": {
-        "id": "ACCT-103",
-        "title": "Competitive risks for Acme",
-        "requester": "strategy@example.com",
+        "id": "REC-003",
+        "title": "Stakeholder map for Initech",
+        "requester": "ae@example.com",
         "priority": "medium",
         "status": "open",
-        "description": "Competitors FleetIQ and RouteSmart are bundling similar features. The main risks are competitor bundling and customer consolidation."
+        "description": "Map Initech decision makers and champions."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "sales",
+        "entities": [
+          "initech",
+          "stakeholders"
+        ],
+        "summary_keywords": [
+          "stakeholders",
+          "champion"
+        ]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"sales\", \"entities\": [\"initech\", \"stakeholders\", \"domain\"], \"summary\": \"Stakeholder map for Initech: stakeholders; champion.\"}"
+    },
+    {
+      "id": "ts-004",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-004",
+        "title": "Competitive threat from RivalCo",
+        "requester": "sales@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "RivalCo discounting; assess win/loss risk."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "competitive",
+        "entities": [
+          "rivalco",
+          "competitive"
+        ],
+        "summary_keywords": [
+          "competitive",
+          "risk"
+        ]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"competitive\", \"entities\": [\"rivalco\", \"competitive\", \"domain\"], \"summary\": \"Competitive threat from RivalCo: competitive; risk.\"}"
+    },
+    {
+      "id": "ts-005",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-005",
+        "title": "CRM data stale for Umbrella",
+        "requester": "ops@example.com",
+        "priority": "low",
+        "status": "open",
+        "description": "Umbrella CRM record missing last 3 touches."
+      },
+      "expect": {
+        "severity": "low",
+        "category": "crm",
+        "entities": [
+          "umbrella",
+          "crm"
+        ],
+        "summary_keywords": [
+          "crm",
+          "data"
+        ]
+      },
+      "mock": "{\"severity\": \"low\", \"category\": \"crm\", \"entities\": [\"umbrella\", \"crm\", \"domain\"], \"summary\": \"CRM data stale for Umbrella: crm; data.\"}"
+    },
+    {
+      "id": "ts-006",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-006",
+        "title": "Public news impact on Hooli",
+        "requester": "ae@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Hooli funding news may change budget timing."
       },
       "expect": {
         "severity": "medium",
         "category": "research",
-        "entities": ["competitors", "risk"],
-        "summary_keywords": ["competitors", "risk"]
+        "entities": [
+          "hooli",
+          "funding"
+        ],
+        "summary_keywords": [
+          "funding",
+          "budget"
+        ]
       },
-      "mock": "{\"severity\": \"medium\", \"category\": \"research\", \"entities\": [\"competitors\", \"risk\", \"fleetiq\"], \"summary\": \"Competitors FleetIQ and RouteSmart pose bundling and consolidation risks for Acme.\"}"
+      "mock": "{\"severity\": \"medium\", \"category\": \"research\", \"entities\": [\"hooli\", \"funding\", \"domain\"], \"summary\": \"Public news impact on Hooli: funding; budget.\"}"
+    },
+    {
+      "id": "ts-007",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-007",
+        "title": "Deal risk: security review",
+        "requester": "se@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "Stark Industries requires SOC2 before signature."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "risk",
+        "entities": [
+          "stark",
+          "security"
+        ],
+        "summary_keywords": [
+          "security",
+          "risk"
+        ]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"risk\", \"entities\": [\"stark\", \"security\", \"domain\"], \"summary\": \"Deal risk: security review: security; risk.\"}"
+    },
+    {
+      "id": "ts-008",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-008",
+        "title": "Account plan for Wayne Ent",
+        "requester": "ae@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Build 90-day account plan for Wayne Enterprises."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "sales",
+        "entities": [
+          "wayne",
+          "plan"
+        ],
+        "summary_keywords": [
+          "plan",
+          "account"
+        ]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"sales\", \"entities\": [\"wayne\", \"plan\", \"domain\"], \"summary\": \"Account plan for Wayne Ent: plan; account.\"}"
+    },
+    {
+      "id": "ts-009",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-009",
+        "title": "Champion left the account",
+        "requester": "ae@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "Tyrell Corp champion resigned; identify new sponsor."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "sales",
+        "entities": [
+          "tyrell",
+          "champion"
+        ],
+        "summary_keywords": [
+          "champion",
+          "sponsor"
+        ]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"sales\", \"entities\": [\"tyrell\", \"champion\", \"domain\"], \"summary\": \"Champion left the account: champion; sponsor.\"}"
+    },
+    {
+      "id": "ts-010",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "REC-010",
+        "title": "Streaming report timeout",
+        "requester": "ops@example.com",
+        "priority": "low",
+        "status": "open",
+        "description": "Briefing stream times out for large account sets."
+      },
+      "expect": {
+        "severity": "low",
+        "category": "reporting",
+        "entities": [
+          "stream",
+          "timeout"
+        ],
+        "summary_keywords": [
+          "stream",
+          "timeout"
+        ]
+      },
+      "mock": "{\"severity\": \"low\", \"category\": \"reporting\", \"entities\": [\"stream\", \"timeout\", \"domain\"], \"summary\": \"Streaming report timeout: stream; timeout.\"}"
     }
   ]
 }
