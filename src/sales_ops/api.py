@@ -830,6 +830,15 @@ async def agent_team_stream(req: AgentRequest, request: Request) -> StreamingRes
     )
 
 
+@app.get("/report")
+def report() -> dict[str, Any]:
+    """Return a domain-specific report built from the current corpus."""
+    from sales_ops.domain import build_report
+
+    state: _State = app.state.sales
+    return build_report(state.corpus)
+
+
 @app.get("/telemetry", response_model=list[LLMCallRecord])
 def list_telemetry() -> list[LLMCallRecord]:
     """Return recorded LLM token/cost telemetry."""

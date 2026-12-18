@@ -23,6 +23,7 @@ containerized deployment.
   agent graphs.
 - **Approve writes** before `update_ticket_status` or `add_ticket_note` mutate
   the account corpus.
+- **Report** domain-specific brief artifact via /report.
 - **Evaluate** retrieval and prompt quality against golden sets.
 - **Deploy** the React client and FastAPI service from one container.
 
