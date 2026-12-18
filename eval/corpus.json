@@ -1,0 +1,64 @@
+{
+  "documents": [
+    {
+      "id": "DOC-PWD",
+      "title": "Password Reset Guide",
+      "source_uri": "file:///docs/password-reset.md",
+      "content": "To reset your password, go to the sign-in page and choose 'Forgot password'. You will receive a reset link by email. Click the link and choose a new password. Passwords must be at least 12 characters. If you do not receive the email, check your spam folder or contact IT support."
+    },
+    {
+      "id": "DOC-VPN",
+      "title": "VPN Certificate Renewal",
+      "source_uri": "file:///docs/vpn-renewal.md",
+      "content": "The VPN gateway certificate must be renewed every 90 days. Renewal steps: log in to the gateway admin console, generate a new CSR, sign it with the internal CA, and upload the certificate. After renewal, restart the VPN service. Failure to renew causes hourly connection drops."
+    },
+    {
+      "id": "DOC-API",
+      "title": "API Outage Runbook",
+      "source_uri": "file:///docs/api-outage.md",
+      "content": "If the API returns 503 errors, first check the database connection. The database may be unreachable due to a failover or maintenance. Restart the API service after the database recovers. This is a production outage affecting all customers."
+    },
+    {
+      "id": "DOC-BILL",
+      "title": "Billing FAQ",
+      "source_uri": "file:///docs/billing.md",
+      "content": "Invoices are emailed on the first of each month. Payment is due within 30 days. To update your billing address, contact finance. Late payments incur a 1.5% monthly fee."
+    },
+    {
+      "id": "DOC-HR",
+      "title": "Parental Leave Policy",
+      "source_uri": "file:///docs/hr-leave.md",
+      "content": "Employees are entitled to 16 weeks of paid parental leave. Leave can be taken within the first year of the child's birth or adoption. Notify your manager at least 30 days in advance."
+    },
+    {
+      "id": "DOC-NET",
+      "title": "Network Firewall Guide",
+      "source_uri": "file:///docs/firewall.md",
+      "content": "The corporate firewall uses rule-based filtering. To configure a new rule, log in to the firewall admin panel, add the source and destination, choose allow or deny, and apply the rule. Test connectivity after applying."
+    },
+    {
+      "id": "DOC-SALES-CRM",
+      "title": "CRM Account Profile",
+      "source_uri": "file:///crm/acme.md",
+      "content": "Account Acme Corp is in the logistics software industry with $2.4M ARR. The primary contact is the VP of Operations. The open opportunity is in the proposal stage with a $180k expansion deal."
+    },
+    {
+      "id": "DOC-SALES-NEWS",
+      "title": "Public Company News",
+      "source_uri": "file:///news/acme.md",
+      "content": "Acme Corp announced expansion into EMEA and hired a new CRO. Public filings show revenue growth and a push into automation workflows."
+    },
+    {
+      "id": "DOC-SALES-PRODUCT",
+      "title": "Product Brief",
+      "source_uri": "file:///product/brief.md",
+      "content": "The platform offers route optimization, fleet telemetry, and ERP integrations. Pricing is per vehicle per month with volume discounts for enterprise accounts."
+    },
+    {
+      "id": "DOC-SALES-COMPETITIVE",
+      "title": "Competitive Landscape",
+      "source_uri": "file:///research/competitive.md",
+      "content": "Main competitors include FleetIQ and RouteSmart. Differentiators are real-time telemetry, ERP integrations, and a lower per-vehicle price. Risks are competitor bundling and customer consolidation."
+    }
+  ]
+}

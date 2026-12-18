@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "id": "chat-001",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "Which account has the largest expansion opportunity?" },
+      "expect": { "keywords": ["account", "expansion", "opportunity"] },
+      "mock": "Acme Corp is the account with the largest expansion opportunity: a $180k proposal-stage deal on top of $2.4M ARR."
+    },
+    {
+      "id": "chat-002",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "What public news should go into the briefing?" },
+      "expect": { "keywords": ["news", "briefing", "emea"] },
+      "mock": "Include the public news that Acme expanded into EMEA and hired a new CRO; cite the news source in the briefing."
+    },
+    {
+      "id": "chat-003",
+      "prompt_id": "chat_user",
+      "prompt_version": "1.0.0",
+      "task": "chat",
+      "input": { "message": "How do I cite CRM data in a briefing?" },
+      "expect": { "keywords": ["crm", "cite", "briefing"] },
+      "mock": "Use the CRM account profile for facts and cite the source document ID in the briefing, for example [DOC-SALES-CRM]."
+    }
+  ]
+}

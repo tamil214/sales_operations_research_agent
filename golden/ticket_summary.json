@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "id": "ts-001",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "ACCT-101",
+        "title": "Acme expansion opportunity",
+        "requester": "ae@example.com",
+        "priority": "high",
+        "status": "open",
+        "description": "Acme Corp has a $180k expansion deal in the proposal stage on top of $2.4M ARR. The VP of Operations is the primary contact."
+      },
+      "expect": {
+        "severity": "high",
+        "category": "account",
+        "entities": ["acme", "expansion"],
+        "summary_keywords": ["expansion", "opportunity"]
+      },
+      "mock": "{\"severity\": \"high\", \"category\": \"account\", \"entities\": [\"acme\", \"expansion\", \"arr\"], \"summary\": \"Acme has a $180k expansion opportunity in the proposal stage on top of $2.4M ARR.\"}"
+    },
+    {
+      "id": "ts-002",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "ACCT-102",
+        "title": "Acme public news for briefing",
+        "requester": "research@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Public filings show Acme expanded into EMEA, hired a new CRO, and reported revenue growth. Include this in the briefing."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "research",
+        "entities": ["emea", "revenue"],
+        "summary_keywords": ["emea", "revenue"]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"research\", \"entities\": [\"emea\", \"revenue\", \"cro\"], \"summary\": \"Public news shows Acme expanded into EMEA, hired a new CRO, and reported revenue growth.\"}"
+    },
+    {
+      "id": "ts-003",
+      "prompt_id": "ticket_summary",
+      "prompt_version": "1.0.0",
+      "task": "ticket_summary",
+      "input": {
+        "id": "ACCT-103",
+        "title": "Competitive risks for Acme",
+        "requester": "strategy@example.com",
+        "priority": "medium",
+        "status": "open",
+        "description": "Competitors FleetIQ and RouteSmart are bundling similar features. The main risks are competitor bundling and customer consolidation."
+      },
+      "expect": {
+        "severity": "medium",
+        "category": "research",
+        "entities": ["competitors", "risk"],
+        "summary_keywords": ["competitors", "risk"]
+      },
+      "mock": "{\"severity\": \"medium\", \"category\": \"research\", \"entities\": [\"competitors\", \"risk\", \"fleetiq\"], \"summary\": \"Competitors FleetIQ and RouteSmart pose bundling and consolidation risks for Acme.\"}"
+    }
+  ]
+}

@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Course handbook documents (not project code)
+docs/
+
+# Pytest temp dirs
+pytest-cache-files-*/
+
+# Node.js / front end (web/)
+node_modules/
+web/dist/
+web/.vite/
+*.local
+
+web/coverage/
+
+.sales_vectors/
+eval/_vectors/

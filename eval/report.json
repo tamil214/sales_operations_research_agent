@@ -1,0 +1,355 @@
+{
+  "versions": {
+    "v1": {
+      "mean_context_precision": 0.1923,
+      "mean_context_recall": 0.7692,
+      "mean_answer_relevance": 0.8846,
+      "mean_faithfulness": 0.8077,
+      "grounded_rate": 0.8462,
+      "cases": [
+        {
+          "id": "ev-001",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-PWD",
+            "DOC-BILL",
+            "DOC-NET",
+            "DOC-SALES-PRODUCT"
+          ]
+        },
+        {
+          "id": "ev-002",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-VPN",
+            "DOC-NET",
+            "DOC-PWD",
+            "DOC-SALES-NEWS"
+          ]
+        },
+        {
+          "id": "ev-003",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-API",
+            "DOC-HR",
+            "DOC-PWD",
+            "DOC-SALES-NEWS"
+          ]
+        },
+        {
+          "id": "ev-004",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-BILL",
+            "DOC-SALES-NEWS",
+            "DOC-SALES-PRODUCT",
+            "DOC-HR"
+          ]
+        },
+        {
+          "id": "ev-005",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-HR",
+            "DOC-SALES-NEWS",
+            "DOC-SALES-CRM",
+            "DOC-VPN"
+          ]
+        },
+        {
+          "id": "ev-006",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 0.5,
+          "faithfulness": 0.5,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-NET",
+            "DOC-API",
+            "DOC-PWD",
+            "DOC-SALES-NEWS"
+          ]
+        },
+        {
+          "id": "ev-007",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-008",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 0.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-009",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-SALES-CRM",
+            "DOC-SALES-NEWS",
+            "DOC-HR",
+            "DOC-API"
+          ]
+        },
+        {
+          "id": "ev-010",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-SALES-NEWS",
+            "DOC-SALES-PRODUCT",
+            "DOC-SALES-CRM",
+            "DOC-BILL"
+          ]
+        },
+        {
+          "id": "ev-011",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-SALES-PRODUCT",
+            "DOC-SALES-CRM",
+            "DOC-HR",
+            "DOC-SALES-NEWS"
+          ]
+        },
+        {
+          "id": "ev-012",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-SALES-COMPETITIVE",
+            "DOC-PWD",
+            "DOC-NET",
+            "DOC-SALES-PRODUCT"
+          ]
+        },
+        {
+          "id": "ev-013",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-HR",
+            "DOC-PWD",
+            "DOC-SALES-NEWS",
+            "DOC-SALES-PRODUCT"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "mean_context_precision": 0.3526,
+      "mean_context_recall": 0.7692,
+      "mean_answer_relevance": 0.8846,
+      "mean_faithfulness": 0.7308,
+      "grounded_rate": 0.7692,
+      "cases": [
+        {
+          "id": "ev-001",
+          "context_precision": 1.0,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-PWD"
+          ]
+        },
+        {
+          "id": "ev-002",
+          "context_precision": 0.3333,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-VPN",
+            "DOC-API",
+            "DOC-NET"
+          ]
+        },
+        {
+          "id": "ev-003",
+          "context_precision": 0.5,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-API",
+            "DOC-HR"
+          ]
+        },
+        {
+          "id": "ev-004",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-BILL",
+            "DOC-SALES-NEWS",
+            "DOC-SALES-PRODUCT",
+            "DOC-HR"
+          ]
+        },
+        {
+          "id": "ev-005",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-HR",
+            "DOC-SALES-NEWS",
+            "DOC-SALES-CRM",
+            "DOC-PWD"
+          ]
+        },
+        {
+          "id": "ev-006",
+          "context_precision": 0.3333,
+          "context_recall": 1.0,
+          "answer_relevance": 0.5,
+          "faithfulness": 0.5,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-NET",
+            "DOC-PWD",
+            "DOC-API"
+          ]
+        },
+        {
+          "id": "ev-007",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-008",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 0.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        },
+        {
+          "id": "ev-009",
+          "context_precision": 0.3333,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-SALES-CRM",
+            "DOC-SALES-NEWS",
+            "DOC-HR"
+          ]
+        },
+        {
+          "id": "ev-010",
+          "context_precision": 0.25,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-SALES-NEWS",
+            "DOC-SALES-CRM",
+            "DOC-SALES-PRODUCT",
+            "DOC-BILL"
+          ]
+        },
+        {
+          "id": "ev-011",
+          "context_precision": 0.3333,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-SALES-PRODUCT",
+            "DOC-SALES-CRM",
+            "DOC-HR"
+          ]
+        },
+        {
+          "id": "ev-012",
+          "context_precision": 1.0,
+          "context_recall": 1.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 1.0,
+          "grounded": true,
+          "retrieved_document_ids": [
+            "DOC-SALES-COMPETITIVE"
+          ]
+        },
+        {
+          "id": "ev-013",
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "answer_relevance": 1.0,
+          "faithfulness": 0.0,
+          "grounded": false,
+          "retrieved_document_ids": []
+        }
+      ]
+    }
+  },
+  "lift_v2_over_v1": {
+    "context_precision": 0.1603,
+    "context_recall": 0.0,
+    "answer_relevance": 0.0,
+    "faithfulness": -0.0769
+  }
+}

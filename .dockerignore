@@ -1,0 +1,14 @@
+.venv/
+.git/
+.gitignore
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+__pycache__/
+*.pyc
+tests/
+docs/
+learning-guides/
+.vscode/
+.env

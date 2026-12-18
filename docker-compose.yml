@@ -1,0 +1,16 @@
+# Sales Ops Research — one-command full-stack deploy.
+# A single service builds the React client and serves it with the FastAPI
+# back end, so `docker compose up` is the whole deployment.
+services:
+  sales:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional overrides — copy .env.example values here or use env_file.
+      SALES_LLM_PROVIDER: ${SALES_LLM_PROVIDER:-openai-compatible}
+      SALES_LLM_BASE_URL: ${SALES_LLM_BASE_URL:-}
+      SALES_LLM_API_KEY: ${SALES_LLM_API_KEY:-}
+      SALES_LLM_MODEL: ${SALES_LLM_MODEL:-gpt-4o-mini}
+      SALES_CORS_ORIGINS: ${SALES_CORS_ORIGINS:-http://localhost:8000}
+    restart: unless-stopped
